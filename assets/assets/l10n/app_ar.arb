@@ -178,5 +178,14 @@
   "settingsPasswordChanged": "تم تغيير كلمة المرور",
   "themeDark": "داكن",
   "themeLight": "فاتح",
-  "themeSystem": "تلقائي"
+  "themeSystem": "تلقائي",
+  "needsTitle": "احتياجات",
+  "needsEmpty": "لا توجد احتياجات",
+  "needAdd": "إضافة احتياج",
+  "needEdit": "تعديل الاحتياج",
+  "needPriceOptional": "السعر (اختياري)",
+  "needNoPrice": "بدون سعر لسه",
+  "needBought": "تم الشراء",
+  "needPending": "لسه ما اتشتراش",
+  "needMarkBought": "تم الشراء"
 }

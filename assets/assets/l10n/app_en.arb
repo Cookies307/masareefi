@@ -178,5 +178,14 @@
   "settingsPasswordChanged": "Password changed",
   "themeDark": "Dark",
   "themeLight": "Light",
-  "themeSystem": "System"
+  "themeSystem": "System",
+  "needsTitle": "Needs",
+  "needsEmpty": "No needs yet",
+  "needAdd": "Add need",
+  "needEdit": "Edit need",
+  "needPriceOptional": "Price (optional)",
+  "needNoPrice": "No price yet",
+  "needBought": "Bought",
+  "needPending": "Not bought yet",
+  "needMarkBought": "Mark bought"
 }
