@@ -187,5 +187,6 @@
   "needNoPrice": "بدون سعر لسه",
   "needBought": "تم الشراء",
   "needPending": "لسه ما اتشتراش",
-  "needMarkBought": "تم الشراء"
+  "needMarkBought": "تم الشراء",
+  "needPrice": "السعر"
 }

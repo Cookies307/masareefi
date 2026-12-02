@@ -187,5 +187,6 @@
   "needNoPrice": "No price yet",
   "needBought": "Bought",
   "needPending": "Not bought yet",
-  "needMarkBought": "Mark bought"
+  "needMarkBought": "Mark bought",
+  "needPrice": "Price"
 }
